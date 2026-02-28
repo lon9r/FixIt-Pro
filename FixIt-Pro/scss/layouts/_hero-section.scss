@@ -1,0 +1,94 @@
+.hero-section{
+
+   padding: 64px 32px; 
+   background: linear-gradient(
+    to bottom right,
+    #eff6ff,
+    #e0e7ff);
+
+&__container{
+    margin: 0 70px;
+    display: flex;
+    gap: 60px;
+}
+
+&__hero-text-block{
+    font-size: 40px;
+  
+}
+&__hero-text{
+     margin-bottom: 24px;
+     font-weight: 700;
+     line-height: 60px;
+}
+&__hero-text-blue{
+    color: #2563eb;
+    margin: 0;
+}
+&__main-text{
+    font-size: 18px;
+    color: #4b5563;
+    margin-bottom: 32px;
+    
+
+}
+
+&__subtitle{
+    font-weight: 400;
+    font-size: 20px;
+}
+&__hero-buttons-block{
+    display: flex;
+    gap: 16px;
+}
+&__blue-btn{
+    background: #2563eb;
+    border: none;
+    border-radius: 8px;
+    padding: 22px 32px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+     box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+    &:hover{
+        background: #1d4ed8;
+    }
+}
+&__transp-btn{
+    background: transparent;
+    color: #374151;
+    padding: 16px 32px;
+    border: 2px solid #d1d5db ;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    &:hover{
+        border: 2px solid #9ca3af;
+    }
+}
+&__additionally-text-list{
+    display: flex;
+    gap: 6px;
+    padding: 0;
+    margin-top: 30px
+}
+&__additionally-text-list-elem{
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+}
+
+&__check-mark{
+    width: 10%;
+}
+
+&__photo{
+     width: 616px;
+    height: 480px;
+    border-radius: 20px;
+}
+}

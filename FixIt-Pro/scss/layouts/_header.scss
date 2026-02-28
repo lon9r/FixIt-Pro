@@ -1,0 +1,67 @@
+.header{
+    padding: 16px 0px ;
+   
+&__container{
+    margin: 0 120px;
+}
+&__nav{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+&__logo-text{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    color: #2563eb;
+}
+
+
+&__menu{
+    display: flex;
+    gap: 32px;
+}
+
+&__menu-text{
+    font-weight: 500;
+    font-size: 16px;
+
+}
+&__menu-text {
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.1s ease;
+        &:hover{
+        color: #2563eb;
+    }
+} 
+
+
+&__contacts{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+&__contacts-phone{
+    color: #2563eb;
+    font-weight: 600;
+}
+
+&__contacts-btn{
+    padding: 12px 24px;
+    background: #2563eb;
+     border-radius:8px;
+     border: none;
+     color: white;
+     font-weight: 600;
+     font-size: 14px;
+     letter-spacing: 1px;
+     cursor: pointer;
+      transition: color 0.1s ease;
+     &:hover{
+        background: #1d4ed8;
+     }
+}
+}

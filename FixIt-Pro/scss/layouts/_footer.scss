@@ -1,0 +1,59 @@
+.footer{
+ background-color: #111827; 
+ 
+  
+&__container{
+    margin: 0 120px;
+    padding: 48px 32px;
+
+}
+
+&__content-block{
+    display: flex;
+    align-items: top;
+    gap: 150px;
+}
+
+&__title{
+    margin-bottom: 16px;
+    font-size: 18px;       
+    font-weight: 600;     
+    color: #ffffff;
+  
+}
+
+&__logo{
+    font-size: 24px;       
+    font-weight: 700;       
+    color: #ffffff;
+    font-weight: 500;
+
+}
+
+&__subtitle{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #9ca3af;        
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+&__list-elem {
+    font-size: 16px;
+  color: #9ca3af;
+ 
+  margin-bottom: 14px;
+  font-weight: 500;
+
+}
+&__list-elem a{
+    font-size: 16px;
+  color: #9ca3af;
+  transition: color 0.1s ease;
+  margin-bottom: 8px;
+
+}
+&__list-elem :hover{
+    color: #ffffff;
+}
+}
